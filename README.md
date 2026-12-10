@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Mohammed Rahees P, AI and Automation Engineer. A small run board shows jobs moving from Queue to Running to Done." width="100%">
+  <img src="assets/banner-light.svg" alt="Mohammed Rahees P, AI and Automation Engineer. Illustration: a small robot puts jobs on a conveyor, a robot arm works on each job, and finished jobs drop into a bin." width="100%">
 </picture>
 
 **AI & Automation Engineer** at AM Motors, Kerala, India. I build unattended UiPath and Python bots, and LLM tools, that run around the clock.

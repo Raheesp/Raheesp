@@ -30,11 +30,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SANS = "-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
 MONO = "ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace"
 
+# Neutral palette shared with make_static.py; `acc` (GitHub green) is the only colour, for the live pulse.
 THEMES = {
-    "dark": dict(panel="#0F1A19", edge="#22403B", ink="#E6EDF3", soft="#A3B8B3", teal="#3CC6A6",
-                 track="#22403B", heat=["#1B2B29", "#17594C", "#1F8C74", "#2FB594", "#3CC6A6"]),
-    "light": dict(panel="#F3F8F7", edge="#C5DCD7", ink="#12302B", soft="#44625C", teal="#0B6B5B",
-                  track="#D5E6E2", heat=["#DCE9E6", "#A9D3C9", "#5FB09F", "#2A8A77", "#0B6B5B"]),
+    "dark": dict(panel="#151B23", edge="#30363D", ink="#F0F6FC", soft="#9198A1", teal="#F0F6FC", bar="#9198A1",
+                 track="#262D36", acc="#3FB950", heat=["#1F2630", "#353D48", "#59626E", "#8B949E", "#E6EDF3"]),
+    "light": dict(panel="#F6F8FA", edge="#D1D9E0", ink="#1F2328", soft="#59636E", teal="#1F2328", bar="#59636E",
+                  track="#E1E6EB", acc="#1F883D", heat=["#EBEEF1", "#D1D9E0", "#AEB7C1", "#6E7781", "#1F2328"]),
 }
 
 
@@ -109,6 +110,8 @@ def card(d, c):
 .ink{{fill:{c['ink']}}}.soft{{fill:{c['soft']}}}.teal{{fill:{c['teal']}}}
 .bar{{transform-box:fill-box;transform-origin:left}}
 @media (prefers-reduced-motion: no-preference){{
+ .pr{{animation:pr 2.4s cubic-bezier(.2,.6,.3,1) infinite}}
+ @keyframes pr{{0%{{transform:scale(1);opacity:.75}}100%{{transform:scale(3);opacity:0}}}}
  .bar{{animation:grow 1.1s cubic-bezier(.2,.7,.2,1) both}}
  @keyframes grow{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
  .cell{{animation:pop .5s ease-out both}}
@@ -125,7 +128,10 @@ def card(d, c):
            f'<title id="t">GitHub activity</title><desc id="d">{escape(desc)}</desc><style>{css}</style>',
            f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="14" fill="{c["panel"]}" stroke="{c["edge"]}"/>',
            f'<text class="sans ink" x="28" y="42" font-size="20" font-weight="700">GitHub activity</text>',
-           f'<text class="mono soft" x="852" y="42" font-size="12.5" text-anchor="end">updated {escape(d["updated"])}</text>']
+           f'<text class="mono soft" x="852" y="42" font-size="12.5" text-anchor="end">updated {escape(d["updated"])}</text>',
+           f'<circle cx="{W - 196}" cy="38" r="3.8" fill="{c["acc"]}"/>'
+           f'<circle class="pr" cx="{W - 196}" cy="38" r="3.8" fill="none" stroke="{c["acc"]}" stroke-width="1.2" opacity="0" '
+           f'style="transform-box:fill-box;transform-origin:center"/>']
     stats = [(str(d["repos"]), "public repositories")]
     if cal:
         stats.append((f'{cal["total"]:,}', "contributions, last year"))
@@ -144,7 +150,7 @@ def card(d, c):
                             for di, n in enumerate(w))
             out.append(f'<g class="cell" style="animation-delay:{wi*0.02:.2f}s">{cells}</g>')
         y += 7 * 15 + 22
-        out.append(f'<text class="sans soft" x="28" y="{y}" font-size="13.5">Each square is one day over the last 12 months. Darker means more contributions.</text>')
+        out.append(f'<text class="sans soft" x="28" y="{y}" font-size="13.5">Each square is one day over the last 12 months. A stronger square means more contributions.</text>')
         y += 38
     else:
         y += 14
@@ -161,7 +167,7 @@ def card(d, c):
         ptxt = '&lt;1' if pct < 0.5 else format(pct, '.0f')
         out.append(f'<text class="sans ink" x="28" y="{yy+16}" font-size="14.5">{escape(name)}</text>'
                    f'<rect x="190" y="{yy+4}" width="560" height="14" rx="7" fill="{c["track"]}"/>'
-                   f'<rect class="bar" x="190" y="{yy+4}" width="{w}" height="14" rx="7" fill="{c["teal"]}" style="animation-delay:{i*.12:.2f}s"/>'
+                   f'<rect class="bar" x="190" y="{yy+4}" width="{w}" height="14" rx="7" fill="{c["bar"]}" style="animation-delay:{i*.12:.2f}s"/>'
                    f'<text class="mono soft" x="852" y="{yy+16}" font-size="13.5" text-anchor="end">{ptxt}%</text>')
     if not langs:
         out.append(f'<text class="sans soft" x="28" y="{y+18}" font-size="14.5">No language data available yet.</text>')
