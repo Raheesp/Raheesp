@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="t d">
+<title id="t">Mohammed Rahees P, AI and Automation Engineer</title><desc id="d">Banner with the name and role, and an illustrative run board where jobs move from Queue to Running to Done.</desc>
+<style>.sans{font-family:-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}.mono{font-family:ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace}
+.ink{fill:#12302B}.soft{fill:#44625C}.teal{fill:#0B6B5B}
+.amberT{fill:#845600}
+.chip rect.b{fill:#FFFFFF;stroke:#BCD5D0}
+.chip text{font-family:ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace;font-size:12px;fill:#12302B}
+.col{font-family:ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace;font-size:11px;letter-spacing:1.5px;fill:#44625C}
+.pulse{fill:#1A7F37}
+@media (prefers-reduced-motion: no-preference){
+ .chip{animation:mv 14s linear infinite both}
+ .chip .dot{animation:dc 14s linear infinite both}
+ .bar{transform-box:fill-box;transform-origin:left}
+ .chip .bar{animation:pg 14s linear infinite both;transform-box:fill-box;transform-origin:left}
+ .c2,.c2 .dot,.c2 .bar{animation-delay:-3.5s}
+ .c3,.c3 .dot,.c3 .bar{animation-delay:-7s}
+ .c4,.c4 .dot,.c4 .bar{animation-delay:-10.5s}
+ @keyframes mv{0%{transform:translateX(0);opacity:0}4%{transform:translateX(0);opacity:1}
+  20%{transform:translateX(0)}30%{transform:translateX(124px)}60%{transform:translateX(124px)}
+  70%{transform:translateX(248px)}92%{transform:translateX(248px);opacity:1}
+  98%{transform:translateX(248px);opacity:0}100%{transform:translateX(0);opacity:0}}
+ @keyframes dc{0%,28%{fill:#C98A1B}34%,62%{fill:#0B6B5B}70%,100%{fill:#1A7F37}}
+ @keyframes pg{0%,30%{transform:scaleX(0);fill:#0B6B5B}60%,66%{transform:scaleX(1);fill:#0B6B5B}70%,100%{transform:scaleX(1);fill:#1A7F37}}
+ .lamp{animation:lamp 3.2s ease-in-out infinite}
+ .l2{animation-delay:-1s}.l3{animation-delay:-2s}
+ @keyframes lamp{0%,100%{opacity:1}50%{opacity:.35}}
+ .sweep{animation:sw 5s ease-in-out infinite}
+ @keyframes sw{0%{transform:translateX(0)}100%{transform:translateX(300px)}}
+ .rise{animation:rise .9s ease-out both}
+ @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+ .caret{animation:blink 1.4s steps(1) infinite}
+ @keyframes blink{50%{opacity:0}}
+}</style>
+<rect x="0.5" y="0.5" width="879" height="299" rx="14" fill="#F3F8F7" stroke="#C5DCD7"/>
+<g class="rise"><text class="sans ink" x="36" y="96" font-size="38" font-weight="700">Mohammed Rahees P</text><text class="sans teal" x="36" y="134" font-size="22" font-weight="600">AI &amp; Automation Engineer</text><text class="sans soft" x="36" y="172" font-size="16">I build unattended UiPath and Python bots,</text><text class="sans soft" x="36" y="194" font-size="16">and LLM tools, that run around the clock.</text></g>
+<rect x="36" y="226" width="300" height="40" rx="20" fill="#FFFFFF" stroke="#BCD5D0"/><circle class="lamp" cx="58" cy="246" r="5" fill="#1A7F37"/><text class="sans ink" x="73" y="251" font-size="14.5" font-weight="600">AM Motors, Kerala, India</text>
+<g transform="translate(466,28)"><rect width="390" height="248" rx="10" fill="#F3F8F7" stroke="#C5DCD7"/><rect x="1" y="1" width="388" height="30" rx="9" fill="#FFFFFF"/><text class="mono soft" x="14" y="21" font-size="12">run board</text><text class="mono soft" x="85" y="21" font-size="11" opacity=".8">(illustration)</text><circle class="lamp" cx="334" cy="16" r="4.5" fill="#C98A1B"/><circle class="lamp l2" cx="352" cy="16" r="4.5" fill="#0B6B5B"/><circle class="lamp l3" cx="370" cy="16" r="4.5" fill="#1A7F37"/><text class="col" x="14" y="64">QUEUE</text><rect x="14" y="72" width="112" height="2" rx="1" fill="#C98A1B" opacity=".7"/><text class="col" x="138" y="64">RUNNING</text><rect x="138" y="72" width="112" height="2" rx="1" fill="#0B6B5B" opacity=".7"/><text class="col" x="262" y="64">DONE</text><rect x="262" y="72" width="112" height="2" rx="1" fill="#1A7F37" opacity=".7"/><g transform="translate(0,0)"><g transform="translate(14,84)"><g class="chip c1" style="transform:translateX(0px)"><rect class="b" width="112" height="30" rx="7" stroke-width="1"/><circle class="dot" cx="14" cy="12" r="4.5" fill="#C98A1B"/><text x="26" y="16">data-pull</text><rect x="12" y="21" width="88" height="3" rx="1.5" fill="#D5E6E2"/><rect class="bar" x="12" y="21" width="88" height="3" rx="1.5" fill="#0B6B5B" style="transform:scaleX(0)"/></g></g><g transform="translate(14,117)"><g class="chip c2" style="transform:translateX(124px)"><rect class="b" width="112" height="30" rx="7" stroke-width="1"/><circle class="dot" cx="14" cy="12" r="4.5" fill="#0B6B5B"/><text x="26" y="16">report-gen</text><rect x="12" y="21" width="88" height="3" rx="1.5" fill="#D5E6E2"/><rect class="bar" x="12" y="21" width="88" height="3" rx="1.5" fill="#0B6B5B" style="transform:scaleX(0.55)"/></g></g><g transform="translate(14,150)"><g class="chip c3" style="transform:translateX(248px)"><rect class="b" width="112" height="30" rx="7" stroke-width="1"/><circle class="dot" cx="14" cy="12" r="4.5" fill="#1A7F37"/><text x="26" y="16">mail-out</text><rect x="12" y="21" width="88" height="3" rx="1.5" fill="#D5E6E2"/><rect class="bar" x="12" y="21" width="88" height="3" rx="1.5" fill="#1A7F37" style="transform:scaleX(1)"/></g></g><g transform="translate(14,183)"><g class="chip c4" style="transform:translateX(248px)"><rect class="b" width="112" height="30" rx="7" stroke-width="1"/><circle class="dot" cx="14" cy="12" r="4.5" fill="#1A7F37"/><text x="26" y="16">file-sync</text><rect x="12" y="21" width="88" height="3" rx="1.5" fill="#D5E6E2"/><rect class="bar" x="12" y="21" width="88" height="3" rx="1.5" fill="#1A7F37" style="transform:scaleX(1)"/></g></g></g><rect x="14" y="224" width="362" height="4" rx="2" fill="#D5E6E2"/><svg x="14" y="224" width="362" height="4" viewBox="0 0 362 4"><g class="sweep"><rect x="0" y="0" width="62" height="4" rx="2" fill="#0B6B5B"/></g></svg><text class="mono soft" x="14" y="242" font-size="11">unattended runs, queue to done</text></g>
+</svg>

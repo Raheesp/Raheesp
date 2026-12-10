@@ -1,0 +1,7 @@
+_tmp/
+__pycache__/
+
+# Kept on the owner's PC only
+NOTES.md
+preview.html
+preview-*.png

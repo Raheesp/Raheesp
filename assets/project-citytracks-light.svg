@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="154" viewBox="0 0 880 154" role="img" aria-labelledby="t d">
+<title id="t">City Tracks Dubai: lead management</title><desc id="d">Lead management and sales tracking: captures enquiries, auto-assigns leads and follows each customer from first enquiry to billed invoice. Lead management · Sales tracking. for a Dubai business</desc>
+<style>.sans{font-family:-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}.mono{font-family:ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace}
+.ink{fill:#12302B}.soft{fill:#44625C}.teal{fill:#0B6B5B}
+.amberT{fill:#845600}
+@media (prefers-reduced-motion: no-preference){
+ .card{animation:rise .7s ease-out both}
+ @keyframes rise{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+ .lamp{animation:lamp 3.2s ease-in-out infinite}
+ @keyframes lamp{0%,100%{opacity:1}50%{opacity:.35}}
+}</style>
+<g class="card"><rect x="0.5" y="0.5" width="879" height="153" rx="12" fill="#F3F8F7" stroke="#C5DCD7"/><rect x="0" y="20" width="5" height="114" rx="2.5" fill="#0B6B5B"/><text class="sans ink" x="28" y="40" font-size="22" font-weight="700">City Tracks Dubai: lead management</text><text class="mono soft" x="852" y="38" font-size="14" text-anchor="end">Oct 2026 to now</text><rect x="652.0" y="48" width="200.0" height="24" rx="12" fill="#FFFFFF" stroke="#BCD5D0"/><text class="sans" x="752.0" y="64.5" font-size="13.5" font-weight="600" text-anchor="middle" fill="#44625C">for a Dubai business</text><text class="sans soft" x="28" y="82" font-size="17">Lead management and sales tracking: captures enquiries, auto-assigns leads</text><text class="sans soft" x="28" y="106" font-size="17">and follows each customer from first enquiry to billed invoice.</text><text class="mono teal" x="28" y="136" font-size="14.5">Lead management · Sales tracking</text></g></svg>
