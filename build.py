@@ -18,6 +18,7 @@ drawn without that part. The token is never printed or written.
 """
 import argparse
 import datetime
+import hashlib
 import json
 import os
 import re
@@ -184,6 +185,40 @@ def valid_svg(text):
     return "<script" not in low and "http://" not in low.replace("http://www.w3.org/2000/svg", "") and "url(http" not in low
 
 
+# ------------------------------------------------------------------ image addresses
+IMG_REF = re.compile(r'((?:src|srcset)=")(assets/[\w.-]+\.svg)(?:\?v=[0-9a-f]+)?"')
+
+
+def stamp_readme(root=HERE):
+    """Give every image in README.md an address that changes when the image changes
+    (assets/x.svg?v=<hash of the file>). The file names stay the same, so without this a browser,
+    the GitHub app or GitHub's image proxy can keep showing an old copy. Line endings are ignored
+    in the hash, so a Windows checkout and the GitHub Action agree. Returns True if README changed."""
+    path = os.path.join(root, "README.md")
+    try:
+        with open(path, encoding="utf-8", newline="") as f:
+            text = f.read()
+    except OSError:
+        return False
+
+    def repl(m):
+        target = os.path.join(root, m.group(2))
+        if not os.path.isfile(target):
+            return m.group(0)
+        with open(target, "rb") as f:
+            digest = hashlib.sha256(f.read().replace(b"\r\n", b"\n")).hexdigest()[:8]
+        return '%s%s?v=%s"' % (m.group(1), m.group(2), digest)
+
+    new = IMG_REF.sub(repl, text)
+    if new == text:
+        return False
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline="") as f:
+        f.write(new)
+    os.replace(tmp, path)
+    return True
+
+
 # ------------------------------------------------------------------ main
 def main(argv=None):
     ap = argparse.ArgumentParser()
@@ -244,6 +279,9 @@ def main(argv=None):
     if changed:
         with open(data_file, "w", encoding="utf-8", newline="\n") as f:
             json.dump(data, f, indent=1)
+    if stamp_readme():
+        changed = True
+        print("image addresses in README.md updated")
     print("changed" if changed else "no change")
     return 0
 

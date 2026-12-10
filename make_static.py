@@ -744,6 +744,9 @@ def main():
                 f.write(text)
             written += 1
     print("wrote", written, "images")
+    import build                     # same folder: give the README's image addresses the new versions
+    if build.stamp_readme():
+        print("image addresses in README.md updated")
 
 
 if __name__ == "__main__":
