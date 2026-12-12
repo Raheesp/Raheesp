@@ -17,7 +17,7 @@
   ]
  ],
  "langs_by_count": true,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "calendar": {
   "total": 896,
   "weeks": [
@@ -495,7 +495,8 @@
     16,
     5,
     2,
-    7
+    7,
+    0
    ]
   ]
  }
