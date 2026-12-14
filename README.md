@@ -74,8 +74,8 @@ Most of this work is for a company and is not public, so it has no repository he
 ### GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=e4353361">
-  <img src="assets/activity-light.svg?v=5400c455" alt="GitHub activity card: number of public repositories, contributions in the last year when available, and the main languages of my repositories." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=f66da4b4">
+  <img src="assets/activity-light.svg?v=37d8325c" alt="GitHub activity card: number of public repositories, contributions in the last year when available, and the main languages of my repositories." width="100%">
 </picture>
 
 ### Contact
